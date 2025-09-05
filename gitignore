@@ -1,0 +1,65 @@
+# ==========================
+# Archivos de entorno
+# ==========================
+.env
+.env.local
+.env.*.local
+
+# ==========================
+# Archivos del sistema / IDE
+# ==========================
+*.log
+*.cache
+*.bak
+*.swp
+*.swo
+*.tmp
+*.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# ==========================
+# Librerías externas
+# ==========================
+/vendor/
+/libs/PHPMailer/test/
+/libs/PHPMailer/examples/
+
+# ==========================
+# Archivos de dependencias
+# ==========================
+composer.lock
+package-lock.json
+yarn.lock
+
+# ==========================
+# Archivos de despliegue
+# ==========================
+/node_modules/
+/npm-debug.log
+/dist/
+/build/
+
+# ==========================
+# Archivos de base de datos o backups
+# ==========================
+*.sql
+*.sqlite
+*.db
+*.backup
+
+# ==========================
+# Carpeta de almacenamiento temporal
+# ==========================
+/storage/
+.tmp/
+.cache/
+
+# ==========================
+# Archivos de integración The Factory (sensibles)
+# ==========================
+/libs/IntegracionTheFactory/*.xml
+/libs/IntegracionTheFactory/*.json
+/libs/IntegracionTheFactory/*.log
